@@ -16,7 +16,7 @@
    Later, if you deploy the backend, change this URL.
 */
 
-const API_URL = "http://localhost:5000/api";
+const API_URL = "/api";
 
 
 /* =========================================================
@@ -182,12 +182,16 @@ function getLoggedInUser() {
 /*
    Save customer login information.
 */
-function saveLoggedInUser(user) {
+function saveLoggedInUser(user, token = null) {
 
     localStorage.setItem(
         "furnishers_user",
         JSON.stringify(user)
     );
+
+    if (token) {
+        localStorage.setItem("furnishers_token", token);
+    }
 }
 
 
@@ -197,6 +201,7 @@ function saveLoggedInUser(user) {
 function logoutUser() {
 
     localStorage.removeItem("furnishers_user");
+    localStorage.removeItem("furnishers_token");
 
     window.location.href = "index.html";
 }
@@ -1267,7 +1272,7 @@ function initializeLoginPage() {
                 }
 
 
-                saveLoggedInUser(data.user);
+                saveLoggedInUser(data.user, data.token);
 
 
                 showMessage(
@@ -2097,8 +2102,8 @@ function initializePaymentPage() {
                             method: "POST",
 
                             headers: {
-                                "Content-Type":
-                                    "application/json"
+                                "Content-Type": "application/json",
+                                "Authorization": `Bearer ${localStorage.getItem("furnishers_token") || ""}`
                             },
 
                             body: JSON.stringify({

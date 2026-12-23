@@ -1,19 +1,12 @@
-const mysql = require("mysql2");
+const mongoose = require('mongoose');
 
-const db = mysql.createConnection({
-    host: "localhost",
-    user: "root",
-    password: "",
-    database: "ecommerce_db"
-});
+async function connectDatabase() {
+    const uri = process.env.MONGODB_URI;
+    if (!uri) throw new Error('MONGODB_URI is not configured. Add it to your environment variables.');
 
-db.connect((error) => {
-    if (error) {
-        console.error("MySQL connection failed:", error.message);
-        return;
-    }
+    mongoose.set('strictQuery', true);
+    await mongoose.connect(uri, { serverSelectionTimeoutMS: 10000 });
+    console.log('MongoDB connected successfully.');
+}
 
-    console.log("MySQL connected successfully!");
-});
-
-module.exports = db;
+module.exports = { connectDatabase, mongoose };
