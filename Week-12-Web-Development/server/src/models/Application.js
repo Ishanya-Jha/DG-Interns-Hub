@@ -1,0 +1,2 @@
+const mongoose=require('mongoose');
+const schema=new mongoose.Schema({job:{type:mongoose.Schema.Types.ObjectId,ref:'Job',required:true},candidate:{type:mongoose.Schema.Types.ObjectId,ref:'User',required:true},coverLetter:{type:String,default:''},status:{type:String,enum:['Applied','Reviewed','Shortlisted','Rejected','Accepted'],default:'Applied'}},{timestamps:true});schema.index({job:1,candidate:1},{unique:true});module.exports=mongoose.model('Application',schema);
