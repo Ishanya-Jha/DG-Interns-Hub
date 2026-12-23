@@ -105,6 +105,8 @@ Worked on foundational web development concepts and small interactive projects u
 
 **Tech Stack:** `HTML5` `CSS3` `JavaScript`
 
+![Week 1 Project](documents/week-1.png)
+
 [📂 View Week 1 Source Code](Week-1-Web-Development/)
 
 [💼 LinkedIn Update](https://lnkd.in/p/dM_DQ2Kp)
@@ -126,7 +128,7 @@ Worked on interface development involving login screens, dashboard layouts, bill
 
 **Tech Stack:** `HTML5` `CSS3` `JavaScript`
 
-![Week 2 Dashboard](Week-2-Web-Development/Dashboard%20Page.png)
+![Week 2 Project](documents/week-2.png)
 
 [📂 View Week 2 Source Code](Week-2-Web-Development/)
 
@@ -152,6 +154,8 @@ Developed a furniture shopping experience with product browsing, cart functional
 
 **Tech Stack:** `HTML5` `CSS3` `JavaScript` `Node.js` `Express.js` `MySQL`
 
+![Week 3 Project](documents/week-3.jpg)
+
 **Live Frontend:** [Open Furnisher's Web](https://ishanya-jha.github.io/DG-Interns-Hub/Week-3-Web-Development/frontend/index.html)
 
 [📂 View Week 3 Source Code](Week-3-Web-Development/)
@@ -175,7 +179,7 @@ Created a gaming-themed website featuring game cards, search functionality, and 
 
 **Tech Stack:** `HTML5` `CSS3` `JavaScript`
 
-![GameZone Homepage](Week-4-Web-Development/images/game_home.png)
+![Week 4 Project](documents/week-4.png)
 
 [📂 View Week 4 Source Code](Week-4-Web-Development/)
 
@@ -200,7 +204,7 @@ Developed a full-stack authentication application with protected access, user ma
 
 **Tech Stack:** `HTML5` `CSS3` `JavaScript` `Node.js` `Express.js` `MongoDB` `JWT` `bcrypt`
 
-![SecureAccess Admin Dashboard](Week-5-Web-Development/images/admin-dashboard.png)
+![Week 5 Project](documents/week-5.png)
 
 [📂 View Week 5 Source Code](Week-5-Web-Development/)
 
@@ -224,7 +228,7 @@ Worked on integrating registration and login workflows with backend logic and da
 
 **Tech Stack:** `HTML5` `CSS3` `JavaScript` `Node.js` `Express.js` `MongoDB`
 
-![SecureLogin Dashboard](Week-6-Web-Development/images/Dashboard.png)
+![Week 6 Project](documents/week-6.png)
 
 [📂 View Week 6 Source Code](Week-6-Web-Development/)
 
@@ -248,6 +252,8 @@ Built a job and internship landing website using React, reusable components, and
 
 **Tech Stack:** `React` `JavaScript` `CSS3` `React Router`
 
+![Week 7 Project](documents/week-7.png)
+
 [📂 View Week 7 Source Code](Week-7-Web-Development/)
 
 ---
@@ -270,6 +276,8 @@ Focused on backend architecture, REST API development, database operations, midd
 - API testing and documentation.
 
 **Tech Stack:** `Node.js` `Express.js` `MongoDB` `REST APIs` `Postman` `JWT`
+
+![Week 8 Project](documents/week-8.png)
 
 [📂 View Week 8 Source Code](Week-8-Web-Development/)
 
@@ -295,6 +303,8 @@ Worked on React application architecture, reusable components, authentication fl
 
 **Tech Stack:** `React` `Vite` `JavaScript` `CSS3` `Axios` `React Router`
 
+![Week 9 Project](documents/week-9.png)
+
 [📂 View Week 9 Source Code](Week-9-Web-Development/)
 
 ---
@@ -316,6 +326,8 @@ Advanced the job portal implementation through frontend-backend integration, API
 
 **Tech Stack:** `React` `Vite` `Node.js` `Express.js` `MongoDB` `Axios`
 
+![Week 10 Project](documents/week-10.png)
+
 [📂 View Week 10 Source Code](Week-10-Web-Development/)
 
 ---
@@ -336,6 +348,8 @@ Worked on bringing together frontend features, backend routes, database operatio
 - Application structure and documentation.
 
 **Tech Stack:** `React` `Node.js` `Express.js` `MongoDB` `JWT`
+
+![Week 11 Project](documents/week-11.png)
 
 [📂 View Week 11 Source Code](Week-11-Web-Development/)
 
@@ -374,6 +388,8 @@ The final stage brings together the React frontend, Express backend, MongoDB dat
 - Environment-based configuration.
 
 **Tech Stack:** `React` `Vite` `Node.js` `Express.js` `MongoDB` `JWT` `bcrypt` `Helmet` `Axios`
+
+![Week 12 Project](documents/week-12.png)
 
 ### Deployment
 
@@ -432,6 +448,36 @@ Documentation and recognition of my Web Development Internship with DG Interns H
 ### Certificate of Completion
 
 ![Certificate of Completion](documents/certificate-of-completion.jpeg)
+
+---
+
+# ◈ Repository Structure
+
+```text
+DG-Interns-Hub/
+│
+├── documents/
+│   ├── internship-offer-letter.jpeg
+│   └── certificate-of-completion.jpeg
+│
+├── Week-1-Web-Development/
+├── Week-2-Web-Development/
+├── Week-3-Web-Development/
+├── Week-4-Web-Development/
+├── Week-5-Web-Development/
+├── Week-6-Web-Development/
+├── Week-7-Web-Development/
+├── Week-8-Web-Development/
+├── Week-9-Web-Development/
+├── Week-10-Web-Development/
+├── Week-11-Web-Development/
+│
+└── Week-12-Web-Development/
+    ├── client/
+    └── server/
+```
+
+Each weekly directory contains the corresponding project work, source code, and supporting resources.
 
 ---
 
