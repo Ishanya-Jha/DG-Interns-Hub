@@ -449,11 +449,11 @@ Documentation and recognition of my Web Development Internship with DG Interns H
 
 ### Internship Offer Letter
 
-![Internship Offer Letter](documents/internship-offer-letter.png)
+![Internship Offer Letter](documents/internship-offer-letter.jpeg)
 
 ### Certificate of Completion
 
-![Certificate of Completion](documents/certificate-of-completion.png)
+![Certificate of Completion](documents/certificate-of-completion.jpeg)
 
 ---
 
